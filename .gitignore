@@ -1,0 +1,50 @@
+# =============================================================================
+# .gitignore — Developer Guide for Beginners Companion Repository
+# =============================================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Environment variables / secrets — NEVER commit these
+.env
+*.env
+*.pem
+*.key
+secrets.txt
+
+# Logs — generated at runtime
+logs/usage.log
+*.log
+automation.log
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+
+# JetBrains IDEs
+.idea/
+
+# pytest cache
+.pytest_cache/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/

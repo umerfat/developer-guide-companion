@@ -1,0 +1,3 @@
+# DevKit Notes
+# This file is created automatically by setup_devkit.sh with a creation timestamp.
+# Use it to record observations, changes, or decisions about the project.
